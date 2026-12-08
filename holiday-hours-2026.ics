@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TenTrade//Holiday trading hours 2026//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TenTrade holiday trading hours
+NAME:TenTrade holiday trading hours
+X-WR-CALDESC:Market closures and early closes over Christmas and New Year 2
+ 026/27. Times are TenTrade platform time (GMT+2).
+X-WR-TIMEZONE:Etc/GMT-2
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+SOURCE;VALUE=URI:https://www.tentrade.com/calendar/holiday-hours-2026.ics
+BEGIN:VEVENT
+UID:holiday-hours-20261224@tentrade.com
+DTSTAMP:20261208T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:TenTrade trading hours: Christmas Eve
+DESCRIPTION:Christmas Eve\, Thursday 24 December 2026. Times are platform t
+ ime (GMT+2).\nClosed: EU indices\, EU shares\nEarly close (platform time\,
+  GMT+2): US indices at 20:15\, Commodities at 20:45\nOpen\, normal hours: 
+ Cryptos\, US shares\, Forex\n\nPlan around the holiday hours and check you
+ r positions before markets close. Trade now: https://my.tentrade.com/accou
+ nts?utm_source=CRM&utm_medium=Email&utm_campaign=holiday-hours-2012&utm_co
+ ntent=ics_2412
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-hours-20261225@tentrade.com
+DTSTAMP:20261208T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:TenTrade trading hours: Christmas Day
+DESCRIPTION:Christmas Day\, Friday 25 December 2026. Times are platform tim
+ e (GMT+2).\nClosed: EU indices\, US indices\, EU shares\, US shares\, Fore
+ x\, Commodities\nOpen\, normal hours: Cryptos\n\nPlan around the holiday h
+ ours and check your positions before markets close. Trade now: https://my.
+ tentrade.com/accounts?utm_source=CRM&utm_medium=Email&utm_campaign=holiday
+ -hours-2012&utm_content=ics_2512
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-hours-20261228@tentrade.com
+DTSTAMP:20261208T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:TenTrade trading hours: Boxing Day
+DESCRIPTION:Boxing Day\, Monday 28 December 2026. Times are platform time (
+ GMT+2).\nOpen\, normal hours: all markets\n\nPlan around the holiday hours
+  and check your positions before markets close. Trade now: https://my.tent
+ rade.com/accounts?utm_source=CRM&utm_medium=Email&utm_campaign=holiday-hou
+ rs-2012&utm_content=ics_2812
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-hours-20261230@tentrade.com
+DTSTAMP:20261208T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:TenTrade trading hours: Wednesday 30 December
+DESCRIPTION:Wednesday 30 December 2026. Times are platform time (GMT+2).\nE
+ arly close (platform time\, GMT+2): EU shares at 15:00\nOpen\, normal hour
+ s: Cryptos\, EU indices\, US indices\, US shares\, Forex\, Commodities\n\n
+ Plan around the holiday hours and check your positions before markets clos
+ e. Trade now: https://my.tentrade.com/accounts?utm_source=CRM&utm_medium=E
+ mail&utm_campaign=holiday-hours-2012&utm_content=ics_3012
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-hours-20261231@tentrade.com
+DTSTAMP:20261208T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:TenTrade trading hours: New Year's Eve
+DESCRIPTION:New Year's Eve\, Thursday 31 December 2026. Times are platform 
+ time (GMT+2).\nClosed: EU indices\, EU shares\nOpen\, normal hours: Crypto
+ s\, US indices\, US shares\, Forex\, Commodities\n\nPlan around the holida
+ y hours and check your positions before markets close. Trade now: https://
+ my.tentrade.com/accounts?utm_source=CRM&utm_medium=Email&utm_campaign=holi
+ day-hours-2012&utm_content=ics_3112
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-hours-20270101@tentrade.com
+DTSTAMP:20261208T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:TenTrade trading hours: New Year's Day
+DESCRIPTION:New Year's Day\, Friday 1 January 2027. Times are platform time
+  (GMT+2).\nClosed: EU indices\, US indices\, EU shares\, US shares\, Forex
+ \, Commodities\nOpen\, normal hours: Cryptos\n\nPlan around the holiday ho
+ urs and check your positions before markets close. Trade now: https://my.t
+ entrade.com/accounts?utm_source=CRM&utm_medium=Email&utm_campaign=holiday-
+ hours-2012&utm_content=ics_0101
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
